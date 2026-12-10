@@ -1,5 +1,6 @@
 package dev.vesper.polyphonic;
 
+import dev.vesper.polyphonic.common.PolyphonicSoundEvents;
 import dev.vesper.polyphonic.platform.Platform;import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -30,6 +31,7 @@ public class Polyphonic {
 	public static void onInitializeClient() {
 		LOGGER.info("Initializing {} Client on {}", MOD_ID, Polyphonic.xplat().loader());
 		LOGGER.debug("{}: { version: {}; friendly_name: {} }", MOD_ID, MOD_VERSION, MOD_FRIENDLY_NAME);
+		PolyphonicSoundEvents.bootstrap();
 	}
 
 	static Platform xplat() {

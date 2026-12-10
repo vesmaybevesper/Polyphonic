@@ -29,4 +29,6 @@ public class PolyphonicSoundEvents {
 	private static SoundEvent register(final Identifier id, final Identifier soundId) {
 		return Registry.register(BuiltInRegistries.SOUND_EVENT, id, SoundEvent.createVariableRangeEvent(soundId));
 	}
+
+	public static void bootstrap(){}
 }
