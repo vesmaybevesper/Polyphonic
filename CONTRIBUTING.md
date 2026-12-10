@@ -120,8 +120,8 @@ Pull Requests must be completely versioned for all currently **_targeted_** vers
 | Loader | Versions                           |
 |--------|------------------------------------|
 | Forge  | 1.20.1    |
-| Fabric | 1.20.1, 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 |
-| NeoForge | 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 |
+| Fabric | 1.20.1, 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3, 26.4 |
+| NeoForge | 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3, 26.4 |
 
 While the best effort will be made to keep the above list accurate, please double-check `settings.gradle.kts` & `stonecutter.properties.toml` to find a complete list of versions.
 
